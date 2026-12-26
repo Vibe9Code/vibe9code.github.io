@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 245" preserveAspectRatio="none">
+ <defs>
+  <g id="tree"><ellipse cy="-58" rx="30" ry="50" fill="#6dcd83"/><path d="M0 0v-59m0 33-13-12m13-4 10-9" stroke="#439c67" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <g id="grass"><path d="M-8-5l6 9 5-13 3 12 8-7" stroke="#53ba71" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+  <g id="flower"><g fill="#fff"><circle cy="-7" r="6"/><circle cx="7" cy="-2" r="6"/><circle cx="-7" cy="-2" r="6"/><circle cx="4" cy="6" r="6"/><circle cx="-4" cy="6" r="6"/></g><circle r="5" fill="#ffbd32"/></g>
+ </defs>
+ <path fill="#b7eea5" d="M0 42Q225 9 590 144Q1120 8 1440 33V245H0Z"/>
+ <use href="#tree" transform="translate(68 115)"/><use href="#tree" transform="translate(121 111) scale(.65)"/>
+ <use href="#tree" transform="translate(1367 117) scale(1.05)"/>
+ <path fill="#93df8a" d="M0 164Q509-3 944 147Q1277 53 1440 103V245H0Z"/>
+ <path fill="#78d88e" d="M0 88Q164 70 669 207Q1163 72 1440 147V245H0Z"/>
+ <path fill="#afe98b" d="M0 195Q318 169 566 184Q1312 210 1440 122V245H0Z"/>
+ <use href="#grass" x="86" y="166"/><use href="#grass" x="579" y="205"/><use href="#grass" x="1085" y="152"/>
+ <use href="#grass" x="305" y="214"/><use href="#grass" x="1340" y="196"/>
+ <use href="#flower" x="134" y="142"/><use href="#flower" transform="translate(162 158) scale(.72)"/>
+ <use href="#flower" transform="translate(499 218) scale(.74)"/><use href="#flower" transform="translate(959 212) scale(.95)"/>
+ <use href="#flower" transform="translate(988 220) scale(.65)"/><use href="#flower" x="1292" y="147"/>
+</svg>
